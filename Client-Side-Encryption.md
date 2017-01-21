@@ -60,3 +60,4 @@ The SSL Token Binding Protocol is being defined to service this purpose See http
 Javascript encryption is still in the development phase and can only provide a limited protection. Intruders with enough energy will find a way to modify the code of the javascript encryption software, that is generally downloaded from the server. 
 ## WebCryptoAPI
 The WebCryptoAPI initiative is working on providing native encryption routine to web client and make the client side encryption rely on more robust foundation. The following slide show the state of adoption of the Web CryptoAPI.
+![Web Crypto API](https://github.com/adorsys/secure-key-storage/blob/master/images/webCryptoAPI.png)
